@@ -1,0 +1,6 @@
+{
+  "name": "Creator Companion AI",
+  "description": "An all-knowing AI Assistant for YouTube and Instagram creators with Screen Analysis, persistent memory, and content planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
